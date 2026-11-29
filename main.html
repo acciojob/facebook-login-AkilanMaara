@@ -1,8 +1,38 @@
-<html>
-  <head>
-    <title>Facebook Login</title>
-  </head>
-  <body>
-    <!-- Write your code here -->
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facebook - Log In or Sign Up</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="left">
+    <img 
+      src="https://fbcdn.net" 
+      alt="Facebook logo" 
+    />
+    <p>Facebook helps you connect and share with the people in your life.</p>
+  </div>
+
+  <div class="right">
+    <form id="loginForm">
+      <input 
+        type="text" 
+        id="email" 
+        placeholder="Email address or phone number" 
+      />
+      <input 
+        type="password" 
+        id="password" 
+        placeholder="Password" 
+      />
+      <button type="submit">Log in</button>
+      <a href="#">Forgotten account?</a>
+    </form>
+    <button class="signup">Create new account</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>

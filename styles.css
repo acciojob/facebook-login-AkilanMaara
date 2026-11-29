@@ -1,1 +1,87 @@
-/*  your css code here. If applicable */
+body {
+  background-color: #f6f6f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+.left {
+  width: 450px;
+  margin-top: 70px;
+  display: inline-block;
+  margin-right: 40px;
+}
+
+.left img {
+  height: 70px;
+  margin-left: -20px;
+}
+
+.left p {
+  font-size: 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #1c1e21;
+  margin-top: 10px;
+}
+
+
+.right {
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0 0 10px #ccc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 20px;
+}
+
+form {
+  display: flex;
+  width: 300px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  font-size: 14px;
+}
+
+button[type="submit"] {
+  background-color: #1877f2;
+  border-radius: 5px;
+  padding: 10px 20px;
+  width: 100%;
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: #1877f2;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.signup {
+  background-color: #42b72a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  width: 300px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
